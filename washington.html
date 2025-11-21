@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washington State</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: #f3f6fa;
+            color: #333;
+        }
+
+        /* Hero Header */
+        .hero {
+            background: linear-gradient(to bottom right, #910b70, #020a14);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+        }
+
+        /* Section */
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #910b70;
+            margin-bottom: 20px;
+        }
+
+        /* Card Layout */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #0b3d91;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="hero">
+    <h1>Washington</h1>
+    <p>The Evergreen State ✨</p>
+</div>
+
+<section>
+    <h2>About Washington</h2>
+    <p>
+        Olympia is the capital city of the U.S. state of Washington. The population was 55,605 at the 2020 census, while the Olympia metropolitan statistical area has an estimated 300,000 people. Olympia is the county seat of Thurston County and anchors the South Puget Sound region of western Washington, 50 miles (80 km) southwest of Seattle.
+
+The Squaxin and other Coast Salish peoples inhabited the southern Puget Sound region prior to the arrival of European and American settlers in the 19th century. The Treaty of Medicine Creek was signed in 1854 and followed by the Treaty of Olympia in 1856; these two treaties forced the Squaxin to relocate to an Indian reservation. Olympia was declared the capital of the Washington Territory in 1853 and incorporated as a town on January 28, 1859. It became a city in 1882.
+
+Aside from its role in the state government, Olympia is also recognized as a countercultural hub in the Pacific Northwest. The city's music scene gained prominence in the 1990s for its role in the emergence of punk rock movements such as riot grrrl and grunge. Olympia is also home to The Evergreen State College, a public liberal arts institution known for its non-traditional curriculum. Intercity Transit provides fare-free bus service throughout the Olympia area, which has high per-capita use of public transportation relative to other cities of its size.
+    </p>
+</section>
+
+<section>
+    <h2>Popular Cities</h2>
+    <div class="card-grid">
+        <div class="card">
+            <img src="image/set.jpg" alt="Seattle">
+            <h3>Seattle</h3>
+            <p>Home of the Space Needle, Pike Place Market, and world-famous coffee culture.</p>
+        </div>
+
+        <div class="card">
+            <img src="image/spoke.jpg" alt="Spokane">
+            <h3>Spokane</h3>
+            <p>Known for its parks, waterfalls, and historic downtown.</p>
+        </div>
+
+        <div class="card">
+            <img src="image/takoma.jpg" alt="Tacoma">
+            <h3>Tacoma</h3>
+            <p>A waterfront city featuring museums, art, and views of Mount Rainier.</p>
+        </div>
+
+        <div class="card">
+            <img src="image/olim.jpg" alt="Olympia">
+            <h3>Olympia</h3>
+            <p>Washington’s capital city, rich in culture and natural scenery.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Foods of Washington</h2>
+    <p>Washington's cuisine celebrates fresh seafood, berries, apples, and Northwest flavors.</p>
+
+    <div class="card-grid">
+        <div class="card">
+            
+            <h3>Washington Apples</h3>
+            <p>World-famous apples grown in the Yakima and Wenatchee valleys.</p>
+        </div>
+
+        <div class="card">
+            
+            <h3>Wild Salmon</h3>
+            <p>The Pacific Northwest is known for delicious wild-caught salmon.</p>
+        </div>
+
+        <div class="card">
+           
+            <h3>Oysters</h3>
+            <p>Puget Sound oysters are considered some of the best in the world.</p>
+        </div>
+
+        <div class="card">
+            
+            <h3>Fresh Berries</h3>
+            <p>Washington grows incredible blueberries, raspberries, and blackberries.</p>
+        </div>
+
+        <div class="card">
+            
+            <h3>Clam Chowder</h3>
+            <p>A warm Pacific Northwest favorite, especially along Seattle’s waterfront.</p>
+        </div>
+
+        <div class="card">
+            
+            <h3>Rainier Cherries</h3>
+            <p>Sweet, golden cherries named after Mount Rainier.</p>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
